@@ -1,0 +1,38 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "source": "https://www.google.com/maps?cid=17009701715364086908",
+    "method": "Direct public Google Maps verification",
+    "httpPublicName": "赤坂 蕎介｜個室蕎麦会席・黒毛和牛しゃぶしゃぶ",
+    "csvName": "赤坂 蕎介｜個室蕎麦会席・黒毛和牛しゃぶしゃぶ",
+    "weeklyHours": {
+      "日曜日の営業時間": "17:30-23:00",
+      "月曜日の営業時間": "17:30-23:00",
+      "火曜日の営業時間": "17:30-23:00",
+      "水曜日の営業時間": "17:30-23:00",
+      "木曜日の営業時間": "17:30-23:00",
+      "金曜日の営業時間": "17:30-23:00",
+      "土曜日の営業時間": "17:30-23:00"
+    },
+    "checkedDate": "2026-12-03"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=17009701715364086908",
+    "https://www.akasaka-kyosuke.com/",
+    "https://res-reserve.com/ja/restaurants/akasaka-kyosuke",
+    "https://tabelog.com/tokyo/A1308/A130801/13024654/",
+    "https://maps.app.goo.gl/oxdxZaFrr46LAAhe8"
+  ],
+  "photoSource": {
+    "folder": "",
+    "hero": null,
+    "detail": null
+  },
+  "omissions": [
+    "Google CSVは「赤坂 蕎介｜個室蕎麦会席・黒毛和牛しゃぶしゃぶ」、公式MapsリンクのHTTP公開データは「赤坂 蕎介｜個室蕎麦会席・黒毛和牛しゃぶしゃぶ」。後者を暫定採用し、親がブラウザ直接確認して確定する。",
+    "Instagramの対象公式アカウントは確認できず、無関係なアカウントを推測掲載しない。",
+    "公式は税込料理価格＋サービス10%別、ResReserveはその合算と一致する額。公式基準の税込料理価格＋10%別を明示。",
+    "既存Vercel URLの別店舗転送は未修正。公開・転送・サイト変更は親担当。"
+  ]
+}
